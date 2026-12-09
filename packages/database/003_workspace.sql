@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS board_shapes(id TEXT PRIMARY KEY,pid TEXT NOT NULL REFERENCES projects(id) ON DELETE CASCADE,uid TEXT NOT NULL REFERENCES users(id),points TEXT NOT NULL,color TEXT NOT NULL,created BIGINT NOT NULL);
+CREATE INDEX IF NOT EXISTS board_project ON board_shapes(pid,created);
+INSERT INTO schema_migrations(version) VALUES(3) ON CONFLICT DO NOTHING;

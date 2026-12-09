@@ -1,0 +1,5 @@
+{
+  "name": "@ct/server",
+  "private": true,
+  "type": "module"
+}
